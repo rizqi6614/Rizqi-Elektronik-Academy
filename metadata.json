@@ -1,0 +1,6 @@
+{
+  "name": "Dashboard Chatbot Mahasiswa",
+  "description": "Dashboard interaktif dengan chatbot bertenaga AI untuk membantu mahasiswa dalam perkuliahan, organisasi, dan produktivitas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
